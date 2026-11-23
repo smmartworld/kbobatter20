@@ -1050,13 +1050,13 @@
       "position": "포수",
       "backNumber": 56,
       "hitType": "우투우타",
-      "seasonAvg": ".270",
-      "seasonObp": ".316",
-      "seasonSlg": ".333",
-      "seasonOps": ".649",
-      "seasonHit": 34,
-      "seasonHr": 1,
-      "seasonRbi": 8
+      "seasonAvg": ".---",
+      "seasonObp": ".---",
+      "seasonSlg": ".---",
+      "seasonOps": ".---",
+      "seasonHit": 0,
+      "seasonHr": 0,
+      "seasonRbi": 0
     },
     {
       "pcode": "55897",
@@ -1101,13 +1101,13 @@
       "position": "내야수",
       "backNumber": 10,
       "hitType": null,
-      "seasonAvg": ".227",
-      "seasonObp": ".315",
-      "seasonSlg": ".308",
-      "seasonOps": ".623",
-      "seasonHit": 48,
-      "seasonHr": 3,
-      "seasonRbi": 20
+      "seasonAvg": ".---",
+      "seasonObp": ".---",
+      "seasonSlg": ".---",
+      "seasonOps": ".---",
+      "seasonHit": 0,
+      "seasonHr": 0,
+      "seasonRbi": 0
     },
     {
       "pcode": "69825",
